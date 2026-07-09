@@ -111,6 +111,8 @@ INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/typearea.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/typearea.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/footmisc/footmisc.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/footmisc/footmisc.sty
+INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/typearea.sty
+INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/typearea.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/scrsize11pt.clo
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/scrsize11pt.clo
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/koma-script/scrsize11pt.clo
@@ -1165,17 +1167,6 @@ INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/mdframed/md-frame-1.mdf
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/mdframed/md-frame-1.mdf
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/mdframed/md-frame-1.mdf
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/mdframed/md-frame-1.mdf
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
-INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/preprint/fullpage.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/tools/enumerate.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/tools/enumerate.sty
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/tools/enumerate.sty
@@ -1623,6 +1614,7 @@ INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/bera/t1fvm.fd
 INPUT /usr/local/texlive/2022/texmf-dist/tex/latex/bera/t1fvm.fd
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/bera/fvmr8t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonar.tfm
+INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonar.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplr9t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplr9t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/mathpazo/zplmr7m.tfm
@@ -1707,15 +1699,15 @@ INPUT /usr/local/texlive/2022/texmf-dist/fonts/vf/public/mathpazo/zplmr7t.vf
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9d.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplbi9d.tfm
+INPUT ./img/vez1.pdf
+INPUT img/vez1.pdf
+INPUT ./img/vez1.pdf
+INPUT ./img/vez1.pdf
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/vf/adobe/palatino/pplbi9d.vf
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplbi8r.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/mathpazo/fplmbi.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplbij8r.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/vf/adobe/palatino/pplr9t.vf
-INPUT ./img/vez1.pdf
-INPUT img/vez1.pdf
-INPUT ./img/vez1.pdf
-INPUT ./img/vez1.pdf
 INPUT ./img/vez2.pdf
 INPUT img/vez2.pdf
 INPUT ./img/vez2.pdf
@@ -1764,6 +1756,8 @@ INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam1
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/public/mathpazo/fplmbb.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplr9d.tfm
+INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonab.tfm
+INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonabi.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9t.tfm
@@ -1773,7 +1767,6 @@ INPUT ./img/hasse5.pdf
 INPUT img/hasse5.pdf
 INPUT ./img/hasse5.pdf
 INPUT ./img/hasse5.pdf
-INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonab.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonab-sc.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9t.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/adobe/palatino/pplri9t.tfm
@@ -3522,7 +3515,6 @@ INPUT ./smallGraphs/g_twinC5.png
 INPUT smallGraphs/g_twinC5.png
 INPUT ./smallGraphs/g_twinC5.png
 INPUT ./smallGraphs/g_twinC5.png
-INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonar.tfm
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/tfm/nowacki/iwona/ec-iwonab.tfm
 INPUT ./res1.tex
 INPUT ./res1.tex
@@ -3551,6 +3543,7 @@ INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/public/fpl/fplrij8a.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/nowacki/iwona/iwonab.pfb
+INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/nowacki/iwona/iwonabi.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/nowacki/iwona/iwonar.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb
 INPUT /usr/local/texlive/2022/texmf-dist/fonts/type1/urw/palatino/uplbi8a.pfb

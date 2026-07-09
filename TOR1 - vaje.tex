@@ -1,7 +1,7 @@
 \RequirePackage{silence} % :-\
     \WarningFilter{scrbook}{Usage of package `titlesec'}
     \WarningFilter{titlesec}{Non standard sectioning command detected}
-\documentclass[11pt,paper=b5,footinclude,headinclude]{scrbook} % KOMA-Script book
+\documentclass[11pt,paper=b5,footinclude,headinclude,DIV=12]{scrbook} % KOMA-Script book
 \usepackage[T1]{fontenc}
 \usepackage[style=arsclassica, parts=false, eulermath=false, palatino=true, eulerchapternumbers=true]{classicthesis}
 
@@ -49,8 +49,6 @@
 
 \newcommand{\komentar}[1]{\textcolor{red}{[#1]}} %for displaying red texts
 
-\usepackage{fullpage}
-%\usepackage{fancyhdr}
 \usepackage{enumerate}
 
 \usepackage{answers} 
@@ -1322,10 +1320,9 @@ $$g = \{(x,a),(y,b),(z,b)\}$$
 (f) Zapiši množici $f^{-1}(\{x,z\})$ in $g(\{x,z\})$.
 
 (g) Zapiši kanonično dekompozicijo funkcije $f$.
-\end{ex}
 
-\textbf{Rešitev:}
-
+\begin{sol}
+	
 (a) Ne, saj je $f(1) = f(4)$.
 
 (b) Ne, saj $z\not\in{\cal Z} f$.
@@ -1337,21 +1334,24 @@ $$g = \{(x,a),(y,b),(z,b)\}$$
 (e) $g\circ f = \{(1,a), (2,b), (3,b), (4,a)\}$. Da, $g\circ f$ je surjektivna.
 
 (f) $f^{-1}(\{x,z\}) = \{1,4\}$, $g(\{x,z\}) = \{a,b\}$.
-%
-%(g) $f = i\circ h\circ p$, kjer je:
-%\begin{itemize}
-%  \item $p:\{1,2,3,4\}\to \{1,2,3,4\}/R = \{\{1,4\},\{2,3\}\}$.
-%
-%$p(1) = p(4) = \{1,4\}$, $p(2) = p(3) = \{2,3\}$.
-%  \item $h:\{\{1,4\},\{2,3\}\}\to \{x,y\}$
-%
-%$h(\{1,4\}) = x$, $h(\{2,3\}) = y$.
-%  \item $i:\{x,y\}\to \{x,y,z\}$
-%
-%$i(x) = x$, $i(y) = y$.
-%\end{itemize}
-\begin{enumerate}
 
+(g) $f = i\circ h\circ p$, kjer je:
+\begin{itemize}
+ \item $p:\{1,2,3,4\}\to \{1,2,3,4\}/R = \{\{1,4\},\{2,3\}\}$.
+
+$p(1) = p(4) = \{1,4\}$, $p(2) = p(3) = \{2,3\}$.
+ \item $h:\{\{1,4\},\{2,3\}\}\to \{x,y\}$
+
+$h(\{1,4\}) = x$, $h(\{2,3\}) = y$.
+ \item $i:\{x,y\}\to \{x,y,z\}$
+
+$i(x) = x$, $i(y) = y$.
+\end{itemize}
+\end{sol}
+\end{ex}
+
+\begin{enumerate}
+\subsubsection{dodatne vaje}
 \item Naj bo $A = \{1,2,3,4\}$, $B = \{x,y,z\}$, $C = \{a,b\}$. Imamo funkciji $f:A\to B$ in $g:B\to C$.
 
 \[ f = \{(1,x),(2,y),(3,y),(4,x)\} \]
@@ -1923,9 +1923,8 @@ pod njim.
 
 
 
-\chapter{Končne in neskončne množice}
+\chapter{Neskončne množice}
 
-\section{Pregled najpomembnejših pojmov in nekaj nalog}
 
 Ključni pojmi:
 \begin{itemize}
@@ -1950,30 +1949,27 @@ njiju ekvipolentna neki podmnožici druge.
 \begin{ex}
 Pokažite, da ima množica vseh funkcij
 $\{f:\mathbb{R}\to \mathbb{R}\}$ večjo moč kot $\mathbb{R}$.
-\end{ex}
 
-
-\bigskip
-\textbf{Rešitev:} Pokazali smo, da je potenčna množica poljubne množice $X$
+\begin{sol}
+	Pokazali smo, da je potenčna množica poljubne množice $X$
 ekvipolentna množici ${\cal C}(X)$ vseh funkcij $f:X\to \{0,1\}$.
 Po Cantorjevem izreku je torej
 $${\cal C}(\mathbb{R})\sim {\cal P}(\mathbb{R})>\mathbb{R}\,.$$
 Torej ima že množica vseh funkcij $f:\mathbb{R}\to \{0,1\}$ večjo moč od kontinuuma!
-\qed
+\end{sol}
+\end{ex}
 
+\begin{ex}
+	Pokaži, da je množica celih števil $\mathbb{N}$ števno neskončna.
+\begin{sol}
+	Res, saj je $\mathbb{Z} = \mathbb{N}\cup (-\mathbb{N})$
+\end{sol}
 
-\section{Zgledi števno neskončnih množic}
-
-\bigskip
-{\em Množica celih števil} $\mathbb{Z}$ je števno neskončna (saj je $\mathbb{Z} = \mathbb{N}\cup (-\mathbb{N})$).
-
-\bigskip
-\hrule
-\bigskip
-
-Tudi {\em množica racionalnih števil} $\mathbb{Q}$ je števno neskončna!
-
-Očitno je dovolj pokazati, da je množica pozitivnih racionalnih števil $\mathbb{Q}_+$
+\end{ex}
+\begin{ex}
+	Pokaži, da je množica racionalnih števil $\mathbb{Q}$ števno neskončna.
+\begin{sol}
+	Dovolj je pokazati, da je množica pozitivnih racionalnih števil $\mathbb{Q}_+$
  števno neskončna, saj je $\mathbb{Q} = \mathbb{Q}_-\cup \{0\}\cup \mathbb{Q}_+$ in je
 $\mathbb{Q}_-\sim \mathbb{Q}_+$.
 
@@ -1986,14 +1982,16 @@ $A_1 = \{\frac{1}{1}, \frac{2}{1}, \frac{3}{1}, \ldots\}$,
 $A_2 = \{\frac{1}{2}, \frac{2}{2}, \frac{3}{2}, \ldots\}$,
 
 $A_3 = \{\frac{1}{3}, \frac{2}{3}, \frac{3}{3}, \ldots\}$, $\ldots$
+\end{sol}
+\end{ex}
 
-%\bigskip
-%$-----------------$
-%\bigskip
 
-{\em Algebraično število}: tako kompleksno število $x$, ki je rešitev kake enačbe oblike
+\begin{ex}
+	{\em Algebraično število} je tako kompleksno število $x$, ki je rešitev kake enačbe oblike
 $$a_nx^n+a_{n-1}x^{n-1}+\ldots+a_1x+a_0 = 0\,,$$
 kjer je $n\in \mathbb{N}$, $n\neq 0$, $a_n\neq 0$ in $a_i\in \mathbb{Z}$ za vse $i$.
+	Pokaži, da je množica algebraičnih števil števno neskončna.
+\begin{sol}
 Tudi množica algebraičnih števil je števno neskončna. Zapišemo jo namreč lahko kot
 (števno neskončno) unijo končnih množic:
 $$A_1\cup A_2\cup A_3\cup \cdots\,,$$
@@ -2003,6 +2001,12 @@ $n+|a_0|+|a_1|+\ldots+|a_n|\le k$.
 Vsaka množica $A_k$ je končna, saj vsebuje le ničle kvečjemu
 $(2k+1)^{k+1}$ polinomov stopnje $\le k$ s koeficienti iz množice $\{-k,-(k-1), \ldots, k-1,k\}$, vsak od takih polinomov pa ima
 $\le k$ ničel.
+\end{sol}
+\end{ex}
+
+\begin{ex}
+ Pokaži, da velja $(0,1]\sim [0,1)\sim [0,1]\sim (0,1)\sim (-1,1)\sim \mathbb{R}$.
+\end{ex}
 
 
 
@@ -2530,7 +2534,7 @@ $\le k$ ničel.
 \includegraphics[scale=0.5,frame]{smallGraphs/g_twinC5.png}    
 }
 \chapter{Seznam Hassejevih diagramov}
-\section{Neoznačeni diagrami\hfill\label{sec:hasse}}
+\section{Neoznačeni diagrami\label{sec:hasse}}
 
 	% Define a macro to draw a Hasse diagram
 	\newcommand{\HasseDiagram}[1]{%
@@ -2712,8 +2716,8 @@ $\le k$ ničel.
 		\draw (c) -- (d) -- (e);
 		\draw (d) -- (f) -- (g);
 	}
-	
-\section{Označeni diagrami\hfill\label{sec:hasse-l}}
+	\newpage
+\section{Označeni diagrami\label{sec:hasse-l}}
 
 	\begin{table}[h!]
 		\centering

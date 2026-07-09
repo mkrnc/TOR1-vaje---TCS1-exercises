@@ -1,0 +1,192 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{enumitem}
+\usepackage{geometry}
+
+\geometry{
+    a4paper,
+    total={170mm,257mm},
+    left=20mm,
+    top=20mm,
+}
+
+\title{Oral Exam Questions: Theoretical Foundations of Computer Science}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\noindent \textbf{Instructions:} Questions marked with an asterisk \textbf{(*)} are considered harder (advanced). They typically require proofs, connecting different concepts, or deeper insight.
+
+\section{Mathematical Logic}
+
+\subsection*{Easy Questions}
+\begin{enumerate}
+    \item Define a proposition (statement) and list the basic logical connectives.
+    \item Explain the difference between implication ($A \Rightarrow B$) and equivalence ($A \Leftrightarrow B$).
+    \item What is a tautology and what is a contradiction? Give an example of each.
+    \item Explain the Law of Excluded Middle and the Law of Non-Contradiction.
+    \item Using a truth table, explain when an implication is false.
+    \item Explain the terms \textit{antecedent} and \textit{consequent}.
+    \item What are De Morgan's Laws? State them in words and symbols.
+    \item Define Conjunctive Normal Form (CNF) and Disjunctive Normal Form (DNF).
+    \item How does a proof by contradiction work? Describe the procedure.
+    \item Explain the principle of Mathematical Induction (base case and inductive step).
+    \item What are the universal ($\forall$) and existential ($\exists$) quantifiers?
+    \item How do we negate a statement containing a universal quantifier $(\neg(\forall x) P(x))$?
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Prove that the implication $A \Rightarrow B$ is logically equivalent to $\neg A \lor B$. %(using a table or reasoning).
+    \item (*) Explain and prove the Law of Contraposition: $(A \Rightarrow B) \Leftrightarrow (\neg B \Rightarrow \neg A)$.
+    \item (*) How do we construct the Canonical Disjunctive Normal Form (CDNF) from a given truth table?
+    \item (*) Prove that $\sqrt{2}$ is an irrational number (proof by contradiction).
+    \item (*) Explain the difference between logical implication (tautology) and a simple conditional statement.
+    \item (*) Prove the transitivity of implication: $((A \Rightarrow B) \land (B \Rightarrow C)) \Rightarrow (A \Rightarrow C)$.
+    \item (*) Explain the difference between "for every $x$ there exists a $y$" ($\forall x \exists y$) and "there exists a $y$ such that for every $x$" ($\exists y \forall x$). Give an example where the order changes the truth value.
+    \item (*) Inductively prove the formula for the sum of the first $n$ natural numbers.
+\end{enumerate}
+
+\section{Set Theory}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item Define the equality of two sets ($A=B$).
+    \item Explain the difference between the membership relation ($\in$) and the subset relation ($\subseteq$).
+    \item What is the empty set and why is it a subset of every set?
+    \item Define the union and intersection of two sets.
+    \item What is the power set $\mathcal{P}(A)$? How many elements does it have if $A$ has $n$ elements?
+    \item Explain the set difference $A \setminus B$ and the symmetric difference.
+    \item What is the complement of a set and when can it be defined?
+    \item Draw a Venn diagram for $A \cap (B \cup C)$.
+    \item What is the Cartesian product $A \times B$?
+   % \item Define an ordered pair $(a, b)$ using sets (Kuratowski definition).
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Explain Russell's Paradox (the set of all sets that do not contain themselves).
+    \item (*) Prove the distributive law for union and intersection: $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$.
+    \item (*) Prove: $A \subseteq B \iff A \cap B = A$.
+    \item (*) Explain and prove De Morgan's Laws for sets (complement of union and intersection).
+    \item (*) Prove that $\mathcal{P}(A) \cap \mathcal{P}(B) = \mathcal{P}(A \cap B)$.
+    \item (*) Why does the equality $\mathcal{P}(A) \cup \mathcal{P}(B) = \mathcal{P}(A \cup B)$ not hold in general? Provide a counterexample.
+    \item (*) Prove the property of the Cartesian product: $A \times (B \cup C) = (A \times B) \cup (A \times C)$.
+    \item (*) List and briefly describe at least three axioms from the ZFC system (e.g., Axiom of Extensionality, Axiom of Union...).
+\end{enumerate}
+
+\section{Relations}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item Define a binary relation $R$ within universe $S$.
+    \item What are the domain and codomain (or range) of a relation?
+    \item Define the inverse relation $R^{-1}$.
+    \item What is the composition of relations $R$ and $S$?
+    \item Define reflexivity and irreflexivity.
+    \item Explain the difference between symmetry and antisymmetry.
+    \item When is a relation transitive?
+    \item What is an equivalence relation?
+    \item Describe an equivalence class and a quotient set (factor set).
+    \item Give an example of a relation that is reflexive but not symmetric.
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Prove the associativity of relation composition: $R \circ (S \circ T) = (R \circ S) \circ T$.
+    \item (*) Prove the property for the inverse of a composition: $(R \circ S)^{-1} = S^{-1} \circ R^{-1}$.
+    \item (*) Prove that equivalence classes form a partition of a set.
+    \item (*) Let $R$ be a relation on $A$. Prove: $R$ is transitive $\iff R \circ R \subseteq R$.
+    \item (*) Construct a relation that is symmetric and transitive, but not reflexive.
+    \item (*) Explain the connection between a partition of a set and an equivalence relation (how to derive one from the other).
+    \item (*) Let $\sim$ be the relation of congruence modulo $n$. Prove that this is an equivalence relation.
+\end{enumerate}
+
+\section{Functions}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item Define a function as a special type of relation.
+    \item What does it mean for a function to be injective?
+    \item What does it mean for a function to be surjective?
+    \item When is a function bijective and what does this imply about its inverse?
+    \item Define the image of a subset $f(A)$ and the preimage $f^{-1}(B)$.
+    \item What is the restriction of a function?
+    \item What is the characteristic function of a set?
+    \item Explain the concept of function composition $g \circ f$.
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Prove: A function $f$ has a left inverse if and only if it is injective.
+    \item (*) Prove: $f^{-1}(A \cup B) = f^{-1}(A) \cup f^{-1}(B)$ (the preimage of a union is the union of preimages).
+    \item (*) Why does only $f(A \cap B) \subseteq f(A) \cap f(B)$ hold for the image of an intersection? Provide a counterexample for equality.
+    \item (*) Describe the canonical decomposition of a function (decomposition into a surjection, bijection, and injection).
+    \item (*) Prove: If $f$ and $g$ are bijections, then $g \circ f$ is also a bijection.
+    \item (*) Prove: If $g \circ f$ is injective, then $f$ is injective. Does $g$ also have to be injective?
+\end{enumerate}
+
+\section{Order Structures}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item Define a partial order (what properties must the relation possess?).
+    \item What is a linear (total) order?
+    \item How do we read a Hasse diagram?
+    \item Explain the difference between a minimal element and the least (first) element.
+    \item What is a chain in a partially ordered set?
+    \item Define the upper and lower bounds of a subset.
+    \item What are the supremum and infimum?
+    \item Define a lattice (as an ordered set).
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Prove: If a least element exists in a partially ordered set, it is unique.
+    \item (*) Define a well-ordering. Why is $(\mathbb{Z}, \le)$ not well-ordered?
+    \item (*) Explain the connection between well-ordering and the principle of induction.
+    \item (*) Prove: In a linearly ordered set, every minimal element is also the least element.
+    \item (*) Provide an example of a set that has a supremum but no maximum.
+    \item (*) What does Zorn's Lemma state? (No proof required, just a precise statement).
+\end{enumerate}
+
+\section{Graphs}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item Define a simple graph, the set of vertices, and the set of edges.
+    \item What is the degree of a vertex?
+    \item Define a complete graph $K_n$, a cycle $C_n$, and a path $P_n$.
+    \item (*) State and prove the Handshaking Lemma (the sum of degrees is even).
+\end{enumerate}
+
+\section{Cardinality (Size of Sets)}
+
+\subsection*{Easy Questions}
+\begin{enumerate}[resume]
+    \item When are two sets equipotent (have the same cardinality)?
+    \item Define a finite set (can be done using $\mathbb{N}_k$ or the Dedekind definition).
+    \item What does it mean for a set to be countably infinite? Give an example.
+    \item Is the set of integers $\mathbb{Z}$ countable? Why?
+    \item Explain the example of Hilbert's Hotel.
+    \item What does $|A| \le |B|$ mean?
+\end{enumerate}
+
+\subsection*{Hard Questions (*)}
+\begin{enumerate}[resume]
+    \item (*) Prove that the union of two countable sets is countable.
+    \item (*) Prove that the set of rational numbers $\mathbb{Q}$ is countable (Cantor's first diagonal argument or table arrangement).
+    \item (*) Describe Cantor's diagonal argument and prove that the interval $(0, 1)$ is not a countable set.
+    \item (*) State and explain the Schröder-Bernstein Theorem.
+    \item (*) Prove Cantor's Theorem: $|A| < |\mathcal{P}(A)|$ (there is no surjection $A \to \mathcal{P}(A)$).
+    \item (*) What is the Continuum Hypothesis?
+    \item (*) Explain the role of the Axiom of Choice in comparing cardinalities (Law of Trichotomy).
+\end{enumerate}
+
+\end{document}
